@@ -7817,5 +7817,12 @@
     "http_status": null,
     "latency_ms": null,
     "error": "ssl_error_and_unreachable: HTTPSConnectionPool(host='sis.sig.uema.br', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "timestamp": "2026-12-20T07:38:04+00:00",
+    "status": "down",
+    "http_status": null,
+    "latency_ms": null,
+    "error": "ssl_error_and_unreachable: HTTPSConnectionPool(host='sis.sig.uema.br', port=443): Read timed out. (read timeout=15)"
   }
 ]
