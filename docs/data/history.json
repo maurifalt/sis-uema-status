@@ -8041,5 +8041,12 @@
     "http_status": 200,
     "latency_ms": 1263,
     "error": "ssl_certificate_invalid"
+  },
+  {
+    "timestamp": "2026-12-27T15:43:39+00:00",
+    "status": "up",
+    "http_status": 200,
+    "latency_ms": 922,
+    "error": "ssl_certificate_invalid"
   }
 ]
