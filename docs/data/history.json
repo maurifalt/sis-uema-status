@@ -8160,5 +8160,12 @@
     "http_status": null,
     "latency_ms": null,
     "error": "timeout"
+  },
+  {
+    "timestamp": "2027-01-01T02:13:46+00:00",
+    "status": "up",
+    "http_status": 200,
+    "latency_ms": 621,
+    "error": "ssl_certificate_invalid"
   }
 ]
